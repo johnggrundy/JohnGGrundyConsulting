@@ -5,30 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Executive Scientific Review | Cognitive training pilot</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
 <style>
-:root{color-scheme:light;--ink:#122434;--muted:#475d6e;--line:#d4e0e4;--paper:#f3f7f8;--accent:#006459;--dark:#102a38;--amber:#ffe7ad}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}h1,h2,h3,p,li{overflow-wrap:break-word}h1,h2,h3{line-height:1.16;margin:0 0 .65em}h1{font-size:clamp(2.1rem,5vw,4.1rem);letter-spacing:-.045em;max-width:18ch}h2{font-size:clamp(1.55rem,3vw,2.4rem);letter-spacing:-.032em}h3{font-size:1.16rem}p{margin:.6em 0 1em}a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid #13867c;outline-offset:4px}.wrap{width:min(1200px,calc(100% - 40px));margin:auto}.skip{position:absolute;left:1rem;top:-10rem;background:#fff;padding:.6rem;z-index:3}.skip:focus{top:.5rem}
-header{background:var(--dark);color:#fff;padding:36px 0 46px;border-bottom:5px solid #3eb8a6}.identity{font-size:.98rem;color:#d7e3e8;margin:0 0 24px}.tier{font-weight:760;letter-spacing:.085em;text-transform:uppercase;color:#adefe4;font-size:.82rem;margin:0 0 12px}.scope{max-width:75ch;color:#e2ecf0;margin:16px 0 0}.fiction{display:inline-block;background:var(--amber);color:#382901;border-radius:5px;padding:3px 9px;font-weight:760}.layout{display:grid;grid-template-columns:205px minmax(0,1fr);gap:28px;padding:28px 0 50px}nav{position:sticky;top:20px;align-self:start;padding:16px 12px;border-left:2px solid var(--line)}nav a{display:block;padding:7px 5px;text-decoration:none;font-weight:650;font-size:.91rem}nav a:hover{text-decoration:underline}main{min-width:0}section{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:18px;padding:clamp(17px,3vw,32px);scroll-margin-top:12px}.verdict{border-top:5px solid var(--accent)}.kicker{color:var(--accent);font-weight:760;font-size:.85rem;text-transform:uppercase;letter-spacing:.065em;margin:0 0 8px}.callout{background:#eaf5f2;border-left:4px solid var(--accent);padding:13px 16px;margin:18px 0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.stats div{background:var(--paper);padding:13px;border-radius:8px}.stats dt{font-weight:650;font-size:.85rem}.stats dd{margin:0;font-size:1.33rem;font-weight:780;font-variant-numeric:tabular-nums}.stats small,.note{color:var(--muted)}.table-wrap{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:.94rem;text-align:left}caption{text-align:left;font-weight:700;margin-bottom:.5em}th,td{padding:10px;vertical-align:top;border-bottom:1px solid var(--line)}thead th{background:#ebf1f3}tbody th{width:26%}td strong{color:var(--accent)}ul,ol{padding-left:1.4rem}li+li{margin-top:.55em}details{border:1px solid var(--line);border-radius:7px;padding:11px 15px;margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--accent)}figure{margin:18px 0;padding:16px;background:var(--paper);border-radius:8px}figcaption{font-weight:720}.plot{height:58px;position:relative;margin:8px 12px 0;border-bottom:1px solid #8ea1a6}.plot span{position:absolute}.ci{left:28.75%;width:45%;top:28px;border-top:4px solid var(--accent)}.point{left:51.25%;top:23px;background:var(--accent);width:14px;height:14px;border-radius:50%;transform:translateX(-50%)}.zero{top:6px;bottom:0;border-left:2px dashed #637982}.zero{left:37.5%}.axis{display:flex;justify-content:space-between;font-size:.78rem;margin:4px 8px 0}.plot-labels{font-size:.86rem;color:var(--muted);margin-top:9px}
-@media(max-width:760px){.layout{grid-template-columns:1fr;gap:12px}nav{position:static;display:flex;flex-wrap:wrap;gap:1px 12px;border-left:0;padding:0}nav a{padding:4px}.wrap{width:calc(100% - 26px)}header{padding:28px 0 32px}}
-@media(max-width:460px){.stats{grid-template-columns:1fr}.table-wrap{overflow:visible}table{font-size:.85rem;table-layout:fixed}th,td{padding:7px 5px}}
+.sample-main { overflow: visible; }
+.report-hero h1 { max-width: 24ch; }
+.report-hero .scope { max-width: 75ch; color: var(--muted); }
+.fiction{display:inline-block;background:var(--blue-soft);color:var(--blue);border-radius:5px;padding:3px 9px;font-weight:760}.layout{display:grid;grid-template-columns:205px minmax(0,1fr);gap:28px;padding:28px 0 50px}.report-nav{position:sticky;top:94px;align-self:start;padding:16px 12px;border-left:2px solid var(--line)}.report-nav a{display:block;padding:7px 5px;text-decoration:none;font-weight:650;font-size:.91rem}.report-nav a:hover{text-decoration:underline}.report-body{min-width:0}.report-body section{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:18px;padding:clamp(17px,3vw,32px);scroll-margin-top:94px}.verdict{border-top:5px solid var(--blue)}.report-body .kicker{color:var(--blue);font-weight:760;font-size:.85rem;text-transform:uppercase;letter-spacing:.065em;margin:0 0 8px}.callout{background:var(--blue-soft);border-left:4px solid var(--blue);padding:13px 16px;margin:18px 0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.stats div{background:var(--blue-soft);padding:13px;border-radius:8px}.stats dt{font-weight:650;font-size:.85rem}.stats dd{margin:0;font-size:1.33rem;font-weight:780;font-variant-numeric:tabular-nums}.stats small,.note{color:var(--muted)}.table-wrap{overflow-x:auto;margin:14px 0}.report-body table{border-collapse:collapse;width:100%;font-size:.94rem;text-align:left}.report-body caption{text-align:left;font-weight:700;margin-bottom:.5em}.report-body th,.report-body td{padding:10px;vertical-align:top;border-bottom:1px solid var(--line)}.report-body thead th{background:var(--blue-soft)}.report-body tbody th{width:26%}td strong{color:var(--blue)}.report-body ul,.report-body ol{padding-left:1.4rem}.report-body li+li{margin-top:.55em}details{border:1px solid var(--line);border-radius:7px;padding:11px 15px;margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--blue)}figure{margin:18px 0;padding:16px;background:var(--blue-soft);border-radius:8px}figcaption{font-weight:720}.plot{height:58px;position:relative;margin:8px 12px 0;border-bottom:1px solid #8ea1a6}.plot span{position:absolute}.ci{left:28.75%;width:45%;top:28px;border-top:4px solid var(--blue)}.point{left:51.25%;top:23px;background:var(--blue);width:14px;height:14px;border-radius:50%;transform:translateX(-50%)}.zero{top:6px;bottom:0;border-left:2px dashed #637982}.zero{left:37.5%}.axis{display:flex;justify-content:space-between;font-size:.78rem;margin:4px 8px 0}.plot-labels{font-size:.86rem;color:var(--muted);margin-top:9px}
+@media(max-width:760px){.layout{grid-template-columns:1fr;gap:12px}.report-nav{position:static;display:flex;flex-wrap:wrap;gap:1px 12px;border-left:0;padding:0}.report-nav a{padding:4px}}
+@media(max-width:460px){.stats{grid-template-columns:1fr}.table-wrap{overflow:visible}.report-body table{font-size:.85rem;table-layout:fixed}th,td{padding:7px 5px}}
 </style>
 </head>
 <body>
-<a class="skip" href="#brief">Skip to decision brief</a>
-<header><div class="wrap">
-<p class="identity">John G. Grundy, Ph.D., FPsyS · Scientific Diligence</p>
-<p class="tier">Executive Scientific Review</p>
+<a class="skip-link" href="#brief">Skip to decision brief</a>
+<header class="site-header"><div class="nav-shell"><a class="brand" href="index.html"><img src="assets/JGGlogo.svg" alt=""><span class="brand-copy"><strong>John G. Grundy, Ph.D., FPsyS</strong><span>Scientific diligence &amp; independent review</span></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button><nav class="nav-links" id="primary-nav" aria-label="Primary navigation"><a href="services.html">Services</a><a href="services.html#pricing">Pricing</a><a href="research.html">Research</a><a href="about.html">About</a><a class="nav-cta" href="contact.html#contact-details">Start an inquiry</a></nav></div></header>
+<main class="sample-main">
+<div class="page-hero report-hero"><div class="container">
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="services.html#pricing">Services</a> / Sample review</div>
+<p class="eyebrow">Executive Scientific Review</p>
 <h1>Does the vendor’s pilot justify buying a company-wide licence?</h1>
 <p><span class="fiction">Fictional client engagement</span></p>
 <p class="scope"><strong>Why the client came to us.</strong> An employer’s operations team was deciding whether to buy a company-wide licence for a cognitive training app. The vendor submitted a six-week pilot report and claimed the app could help employees make fewer processing errors. Before committing to the licence, the team asked us to independently assess whether the vendor’s results backed that claim.</p>
 <p class="scope"><strong>The client’s question.</strong> “Does the pilot show that the app reduces errors in our day-to-day work enough to justify the licence? If the evidence is insufficient, what should we measure before buying?”</p>
 <p class="scope">The employer, vendor, report, and results are made up. The review covers the vendor’s evidence package for this purchase decision. Its scope excludes a comprehensive systematic review.</p>
-</div></header>
-<div class="wrap layout">
-<nav aria-label="Report sections">
+</div></div>
+<div class="container layout">
+<nav class="report-nav" aria-label="Report sections">
 <a href="#brief">Decision brief</a><a href="#claims">Claim assessment</a><a href="#methods">Methods and results</a><a href="#mechanism">Mechanism and transfer</a><a href="#next">Next decision</a><a href="#materials">Materials reviewed</a>
 </nav>
-<main>
+<div class="report-body">
 <section class="verdict" id="brief">
 <p class="kicker">Decision brief</p>
 <h2>The pilot leaves the workplace error claim untested.</h2>
@@ -96,5 +101,8 @@ header{background:var(--dark);color:#fff;padding:36px 0 46px;border-bottom:5px s
 </tbody></table>
 <p class="note">In this scenario, the reviewer received summary output only. Participant-level trial logs, independently verified workplace outcomes, and follow-up after training were unavailable. All material identifiers and numbers are illustrative.</p>
 </section>
-</main></div>
+</div></div>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-grid"><div><div class="footer-brand">John G. Grundy, Ph.D., FPsyS</div><p class="small">Independent scientific diligence and methodological review for high-stakes decisions.</p></div><div><h2>Navigate</h2><a href="index.html">Home</a><a href="services.html">Services</a><a href="services.html#pricing">Pricing</a><a href="research.html">Research</a><a href="about.html">About</a></div><div><h2>Contact</h2><a href="mailto:john@johnggrundy.com">john@johnggrundy.com</a></div></div><div class="footer-bottom"><span>© <span data-year></span> John G. Grundy.</span><span>Independent review; not legal, investment, medical, or regulatory advice.</span></div></div></footer>
+<script src="site.js"></script>
 </body></html>
